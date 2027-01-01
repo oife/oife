@@ -19,13 +19,13 @@
 <text x="500" y="292" class="m" font-size="13" fill="#5f7c98">rune</text>
 <text x="592" y="292" class="m" font-size="13" fill="#e4edf5">RANSAC sine fit, big/small buff</text>
 <text x="850" y="76" class="d" font-weight="500" font-size="22" fill="#e4edf5">GitHub</text>
-<text x="850" y="132" class="d" font-weight="700" font-size="40" fill="#e4edf5">68</text>
+<text x="850" y="132" class="d" font-weight="700" font-size="40" fill="#e4edf5">69</text>
 <text x="850" y="152" class="m" font-size="11" fill="#5f7c98" xml:space="preserve">commits</text>
 <text x="990" y="132" class="d" font-weight="700" font-size="40" fill="#e4edf5">4.5</text>
 <text x="990" y="152" class="m" font-size="11" fill="#5f7c98" xml:space="preserve">years on GitHub</text>
 <text x="850" y="210" class="d" font-weight="700" font-size="40" fill="#e4edf5">11</text>
 <text x="850" y="230" class="m" font-size="11" fill="#5f7c98" xml:space="preserve">public repos</text>
-<text x="990" y="210" class="d" font-weight="700" font-size="36"><tspan fill="#3ab4ff">+298.5k</tspan><tspan fill="#ff3d57" font-size="22" dx="6">−10.1k</tspan></text>
+<text x="990" y="210" class="d" font-weight="700" font-size="36"><tspan fill="#3ab4ff">+299.2k</tspan><tspan fill="#ff3d57" font-size="22" dx="6">−10.6k</tspan></text>
 <text x="990" y="230" class="m" font-size="11" fill="#5f7c98" xml:space="preserve">lines  added / removed</text>
 <text x="850" y="292" class="d" font-weight="500" font-size="22" fill="#e4edf5">Roadmap: TensorRT 10</text>
 <rect x="850" y="308" width="50" height="8" rx="2" fill="#3ab4ff"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></rect>
