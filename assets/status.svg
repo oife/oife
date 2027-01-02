@@ -34,7 +34,7 @@
 <rect x="1018.5" y="308.5" width="49" height="7" rx="2" fill="none" stroke="#1a3a57"/>
 <rect x="1074.5" y="308.5" width="49" height="7" rx="2" fill="none" stroke="#1a3a57"/>
 <text x="850" y="340" class="m" font-size="12" fill="#5f7c98">0/5   next: <tspan fill="#e4edf5">ONNX layout</tspan></text>
-<text x="1160" y="402" text-anchor="end" class="m" font-size="10" fill="#5f7c98">refreshed 2027-01-01 by GitHub Actions</text>
+<text x="1160" y="402" text-anchor="end" class="m" font-size="10" fill="#5f7c98">refreshed 2027-01-02 by GitHub Actions</text>
 <rect width="1200" height="430" fill="url(#s-scan)"/></g>
 <rect x=".5" y=".5" width="1199" height="429" rx="16" fill="none" stroke="#1b2d40"/>
 </svg>
